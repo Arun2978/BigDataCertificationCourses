@@ -13,3 +13,5 @@ https://github.com/lovedlim/BigDataCertificationCourses/blob/main/0_%ED%95%84%EB
 - W = width
 
 https://github.com/lovedlim/BigDataCertificationCourses/blob/main/0_%ED%95%84%EB%8B%B5%ED%98%95/A2.jpg
+
+1
